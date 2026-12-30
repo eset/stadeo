@@ -214,10 +214,10 @@ class CFFSolver(object):
         return new_head
 
     def _eval_updt_lines(self, symb_exec, loc_key):
-        logger.debug("[DBG} block to eval: %s" % self.ircfg.blocks[loc_key])
+        logger.debug("[DBG] block to eval: %s" % self.ircfg.blocks[loc_key])
         if loc_key not in self.all_affected_lines:
             return
-        logger.debug("[DBG} lines to eval: %s" % str(self.all_affected_lines[loc_key]))
+        logger.debug("[DBG] lines to eval: %s" % str(self.all_affected_lines[loc_key]))
         for line_nb in self.all_affected_lines[loc_key]:
             assign_blk = self.ircfg.blocks[loc_key].assignblks[line_nb]
             symb_exec.eval_updt_assignblk(assign_blk)

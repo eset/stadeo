@@ -533,7 +533,7 @@ class ExtendedAsmCFG(AsmCFG):
                 irdst_block = ircfg.blocks[loc_key]
                 todo.update(ircfg.successors(loc_key))
 
-        # we shouldn't stumble upon crashing segm and call operators even thought implicit is required to process
+        # we shouldn't stumble upon crashing segm and call operators even though implicit is required to process
         # initial IRDst(mentioned operators cause crashes of the engine behind implicit) since we operate only on the
         # 2 crucial basic blocks. The predecessor contains range of the jump table, we use it to determine constructs
         # of the jump table and track back base code segment address assignment to target the msvc compiler and x64
@@ -576,7 +576,7 @@ class ExtendedAsmCFG(AsmCFG):
         except (KeyError, TypeError):
             logger.error(
                 "Couldn't symbolically eval predecessor of 0x%x" % loc_db.get_location_offset(cur_bloc.loc_key))
-            # stantinko contains illegal unreachable dereferences prior jmp tables, such as
+            # stantinko contains illegal unreachable dereferences prior to jmp tables, such as
             # xor     eax, eax; movsx   eax, byte ptr [eax]
             return
         # get symbolic execution engine supporting binary memory dereference
@@ -600,7 +600,7 @@ class ExtendedAsmCFG(AsmCFG):
         irdst_equation = symb_exec_both.eval_updt_irblock(irdst_block)
         sizes = set()
         # prevent mem processing via raw arrays by using var ID instead
-        # we also want to set a maximum boundary so slices don't cause the sat solver generate a huge number of results
+        # we also want to set a maximum boundary so slices don't cause the sat solver to generate a huge number of results
         visitor = ExprVisitorCallbackTopToBottom(lambda x: self._eliminate_jtc_var_slice_cb(x, sizes, jtc_var))
         irdst_equation = visitor.visit(irdst_equation)
         predecessor_irdst_equation = visitor.visit(predecessor_irdst_equation)

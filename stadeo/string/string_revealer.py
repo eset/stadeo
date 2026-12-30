@@ -62,7 +62,7 @@ class StringRevealer(object):
         Reveals strings in all functions recognized by IDA
         :param ip: optional, IP of the computer running rpyc server in IDA
         :param port: optional, port of the computer running rpyc server in IDA
-        :param conn: optional, already estabilished connection to running rpyc server in IDA
+        :param conn: optional, already established connection to running rpyc server in IDA
         :return: dictionary mapping each processed function address to the respective revealed strings
         """
         close_conn = False
@@ -93,7 +93,7 @@ class StringRevealer(object):
         :param func_addresses: function addresses to process
         :param ip: optional, IP of the computer running rpyc server in IDA
         :param port: optional, port of the computer running rpyc server in IDA
-        :param conn: optional, already estabilished connection to running rpyc server in IDA
+        :param conn: optional, already established connection to running rpyc server in IDA
         :return: dictionary mapping each processed function address to the respective revealed strings
         """
         close_conn = False
