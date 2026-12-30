@@ -9,7 +9,7 @@ from binascii import hexlify
 from miasm.expression.expression import *
 
 
-# TODO add stubs for other string manipulation functions - current stantinko versions has been seen to only use strcat
+# TODO add stubs for other string manipulation functions - current stantinko versions have been seen to only use strcat
 #  and strcpy via win api
 
 

@@ -43,7 +43,7 @@ class CFFStrategies(object):
         :param context: optional, dictionary assigning merging variable to its value using Miasm expressions
         :param ip: optional, IP of the computer running rpyc server in IDA
         :param port: optional, port of the computer running rpyc server in IDA
-        :param conn: optional, already estabilished connection to running rpyc server in IDA
+        :param conn: optional, already established connection to running rpyc server in IDA
         :param only_one: do not attempt to reveal more than 1 CFF loop
         :return: True on successful deobfuscation, otherwise False
         """
@@ -100,7 +100,7 @@ class CFFStrategies(object):
         :param empty_address: address where to put all the deobfuscated functions
         :param ip: optional, IP of the computer running rpyc server in IDA
         :param port: optional, port of the computer running rpyc server in IDA
-        :param conn: optional, already estabilished connection to running rpyc server in IDA
+        :param conn: optional, already established connection to running rpyc server in IDA
         :return: dictionary assigning each processed function address either to None in case of failure or to the
         respective @ConfirmedMergeFunc instance
         """
@@ -145,7 +145,7 @@ class CFFStrategies(object):
         :param empty_address: address where to put all the deobfuscated functions
         :param ip: optional, IP of the computer running rpyc server in IDA
         :param port: optional, port of the computer running rpyc server in IDA
-        :param conn: optional, already estabilished connection to running rpyc server in IDA
+        :param conn: optional, already established connection to running rpyc server in IDA
         :param recognized_funcs: optional, dictionary assigning each already processed function address either to None
         in case of failure or to the respective @ConfirmedMergeFunc instance; used after repeated execution with
         different initial address

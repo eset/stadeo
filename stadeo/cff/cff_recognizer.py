@@ -207,7 +207,7 @@ class CFFRecognizer(object):
         if expr.is_slice():
             return ExprSlice(expr.arg, 0, size)
         elif isinstance(state[-1], int):
-            # int must be since since all the other args are Expr instance
+            # int must be since all the other args are Expr instance
             return cls(*state[:-1], size)
         elif expr.is_op() and expr.op.startswith("zeroExt"):
             return ExprOp("zeroExt_" + str(size), *expr.args)
@@ -215,7 +215,7 @@ class CFFRecognizer(object):
 
     def _normalize_ircfg(self, conn):
         # unalias stack miasm.re/blog/2017/02/03/data_flow_analysis_depgraph.html , but involve base pointer too
-        # TODO remove manual *BP propagation in normalize_ircfg and use standrad Miasm propagation when it is fixed
+        # TODO remove manual *BP propagation in normalize_ircfg and use standard Miasm propagation when it is fixed
         # remove composes from bigger to smaller, they are not important for us
         bp = {}
         prev_offset = None
@@ -540,7 +540,7 @@ class CFFRecognizer(object):
                 # immediate dominators must contain affected blocks, except the first one, jump table blocks and in
                 # case of merged function the initial range check; check predecessors too
                 if tolerance:
-                    # initial range check check
+                    # initial range check
                     if all(i in self.analyses.dominators[j] or i == j for j in primary_loc_keys):
                         tolerance = False
                         continue

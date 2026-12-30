@@ -37,7 +37,7 @@ def patch_xrefs(find_addr, patch_addr, args, ip='localhost', port=4455, conn=Non
     :param args: dictionary mapping number of argument to its required value
     :param ip: optional, IP of the computer running rpyc server in IDA
     :param port: optional, port of the computer running rpyc server in IDA
-    :param conn: optional, already estabilished connection to running rpyc server in IDA
+    :param conn: optional, already established connection to running rpyc server in IDA
     :return: None
     """
     close_conn = False
